@@ -52,8 +52,6 @@ How to read these numbers:
 - The judge score is low and the spread is large (std 39), meaning the judge gave many near-0 and many high scores and few in between. Expect a 163M model trained on a few billion tokens to behave this way. The judge is itself a small model, so this number is a rough signal, not a benchmark.
 - No standard benchmarks (HellaSwag, ARC, MMLU, ...) have been run yet. They are on the [roadmap](#planned-improvements).
 
-Loss curve for the final SFT phase: `results/sft_loss_curve.png`.
-Sample generations before and after SFT (unselected, first test examples): `results/instruction_before_sft_sample.json`, `results/instruction_after_sft_sample.json`.
 
 ---
 
